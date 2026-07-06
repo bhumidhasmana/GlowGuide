@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeNest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-bowl-food"></i>
+            RecipeNest
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+                <li><a href="#categories">Categories</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <h1>Discover Amazing <span>Recipes</span></h1>
+
+            <p>
+                Search and explore delicious recipes from around the world.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search recipes...">
+
+                <button id="searchBtn">
+                    Search
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+            src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200"
+            alt="Food">
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories" id="categories">
+
+        <h2>Recipe Categories</h2>
+
+        <div class="category-buttons">
+
+            <button class="category-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="category-btn" data-category="breakfast">
+                Breakfast
+            </button>
+
+            <button class="category-btn" data-category="lunch">
+                Lunch
+            </button>
+
+            <button class="category-btn" data-category="dinner">
+                Dinner
+            </button>
+
+            <button class="category-btn" data-category="dessert">
+                Dessert
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Recipes -->
+
+    <section class="recipes" id="recipes">
+
+        <h2>Featured Recipes</h2>
+
+        <div class="recipe-container">
+
+            <!-- Recipe 1 -->
+            <div class="recipe-card" data-category="breakfast">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800">
+                <h3>Avocado Toast</h3>
+                <p>Healthy breakfast recipe.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+
+            <!-- Recipe 2 -->
+            <div class="recipe-card" data-category="lunch">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800">
+                <h3>Chicken Salad</h3>
+                <p>Fresh protein-rich lunch.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+
+            <!-- Recipe 3 -->
+            <div class="recipe-card" data-category="dinner">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800">
+                <h3>Creamy Pasta</h3>
+                <p>Italian style creamy pasta.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+
+            <!-- Recipe 4 -->
+            <div class="recipe-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800">
+                <h3>Chocolate Cake</h3>
+                <p>Soft chocolate dessert.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+
+            <!-- Recipe 5 -->
+            <div class="recipe-card" data-category="breakfast">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800">
+                <h3>Pancakes</h3>
+                <p>Fluffy homemade pancakes.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+
+            <!-- Recipe 6 -->
+            <div class="recipe-card" data-category="dinner">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800">
+                <h3>Grilled Chicken</h3>
+                <p>Juicy grilled chicken recipe.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Recipe Modal -->
+
+    <div class="modal" id="recipeModal">
+
+        <div class="modal-content">
+
+            <span id="closeModal">&times;</span>
+
+            <h2 id="recipeTitle"></h2>
+
+            <p id="recipeInfo"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
